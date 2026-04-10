@@ -1,6 +1,8 @@
 # 🍕 Pizza Sales Analysis Project
 
 <img width="331" height="220" alt="Image" src="https://github.com/user-attachments/assets/6b16f897-8888-4385-971d-5e014d1537c7" />
+
+
 ## 📌 Topic
 Analysis of Pizza Sales Data using Excel and Power BI
 ## 📖 Introduction
